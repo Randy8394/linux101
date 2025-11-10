@@ -33,7 +33,7 @@
 ## Exercise 3
 
 - [ ] The command used to print  number of lines, words and characters in a file is: `wc filename.txt`.
-- ![exercise3](Images/Exercise 3.PNG)
+- ![exercise3](Images/Exercise3.PNG)
 <br>
 
 <br> 
@@ -42,7 +42,7 @@
 
 - [ ] `head -n 3 animals.txt`
 - [ ] `head -n 3 animals.txt | wc`
-- ![exercise4](Images/Exercise 4.PNG)
+- ![exercise4](Images/Exercise4.PNG)
 <br>
 
 <br>
@@ -50,7 +50,7 @@
 ## Exercise 5
 
 - [ ] `grep`.
-- ![exercise5](Images/Exercise 5.PNG)
+- ![exercise5](Images/Exercise5.PNG)
 <br>
 
 <br>
@@ -87,7 +87,7 @@
 
 ## Exercise 9
 - [ ] `grep` is used when you only need to find or filter lines quickly and `awk` is used when you need to process and analyze structured data.
-- ![exercise9](Images/Exercise 9.PNG)
+- ![exercise9](Images/Exercise9.PNG)
 <br> 
 
 <br>
@@ -126,7 +126,7 @@
    * /home
 
 # Exercise 13
-- ![exercise13](Images/Exercise 13.PNG)
+- ![exercise13](Images/Exercise13.PNG)
 
 ## Exercise 14
 - ![exercise14-A](Images/Exercise14A.PNG)
